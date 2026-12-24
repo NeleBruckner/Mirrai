@@ -959,3 +959,19 @@ max-pool-size = ((cpu-count * 2) + effective-disk-count)
 ### Monitor
 - `hikaricp_connections_active` — should stay below max
 - `hikaricp_connections_pending` — growing = pool too small
+
+
+---
+
+## Table of Contents
+
+- [Installation](#installation)
+- [Quick Start](#quick-start)
+- [Configuration](#configuration)
+- [Usage](#usage)
+- [API](#api)
+- [Development](#development)
+- [Contributing](#contributing)
+- [License](#license)
+
+---
